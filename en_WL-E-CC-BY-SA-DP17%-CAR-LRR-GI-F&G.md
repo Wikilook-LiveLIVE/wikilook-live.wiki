@@ -48,4 +48,46 @@ Use search engine for finding more precise information on this license, for find
 
 ## Fair & Good (F&G)
 
-This kind of complex licensing might not be perfect at the time of publishing of this license. Authors of a material licensed under this license might polish the license in future. Please try to comply with the wish of authors, in other words be fair and be good. Internet is medium which is impossible to control and everything published in it can take various shapes. More complex licensing can help to bring some order what happens with Open Source materials presented in simple understandable tags, but needs some time to be properly developed.
+This kind of complex licensing might not be perfect at the time of publishing of this license. Authors of a material licensed under this license might polish the license in future. Please try to comply with the wish of authors, in other words be fair and be good. Internet is medium which is impossible to control and everything published in it can take various shapes. More complex licensing can help to bring some order what happens with Open Source materials presented in simple understandable tags, but needs some time to be properly developed.References
+
+# Mirrors
+
+https://docs.google.com/document/d/1ZH72AqvKyC0XOTAfv4Mda8xudQi5RXPHfwkcYMlUwR8
+http://live.wikilook.com/blog/2015/06/06/wl-e-cc-by-sa-dp17-car-lrr-gi-fg/
+http://live.wikilook.com/ja/2015/06/06/wl-e-cc-by-sa-dp17-car-lrr-gi-fg%EF%BC%88en%E3%83%AA%E3%83%B3%E3%82%AF%EF%BC%89/
+http://live.wikilook.com/cs/2015/06/06/wl-e-cc-by-sa-dp17-car-lrr-gi-fg-en-link/
+http://www.wikilook.com/wiki/WL-E-CC-BY-SA-DP17-CAR-LRR-GI-FG
+https://github.com/Wikilook-LiveLIVE/wikilook-live/wiki/en_WL-E-CC-BY-SA-DP17%25-CAR-LRR-GI-F&G
+https://www.linkedin.com/pulse/article/6005594477169750016
+
+# License
+
+This text is Open Source and available for use or translation under following license.
+
+This material is available under the WL-E-CC-BY-SA-DP17%-CAR-LRR-GI-F&G License.
+
+# Meta
+
+Title: WL-E-CC-BY-SA-DP17%-CAR-LRR-GI-F&G
+Author: Wikilook Comunity
+Original Permanent Link: https://docs.google.com/document/d/1ZH72AqvKyC0XOTAfv4Mda8xudQi5RXPHfwkcYMlUwR8
+Original Bit.ly: http://bit.ly/1G1AX4j
+Categories: Draft, Public, Solution, Wikilook, Wikilook Live
+Tags: draft, license, public, solution, wikilook
+WUUID: wl_cf0357e8-0c36-11e5-a6c0-1697f925ec7b
+Language: en
+
+## WDO_META
+
+-----------------------------------------------------------------------------
+| WDO_META_START
+| WDO_Title: WL_E_CC_BY_SA_DP17%_CAR_LRR_GI_F&G
+| WDO_Author: WDO_Wikilook_Community
+| WDO_Original_Permanent_Link: https://docs.google.com/document/d/1ZH72AqvKyC0XOTAfv4Mda8xudQi5RXPHfwkcYMlUwR8
+| WDO_Original_Bit.ly: http://bit.ly/1G1AX4j
+| WDO_Categories: WDO_Draft, WDO_Public, WDO_Solution, WDO_Wikilook, WDO_Wikilook_Live
+| WDO_Tags: WDO_draft, WDO_license, WDO_public, WDO_solution, WDO_wikilook
+| WDO_WUUID: wl_cf0357e8-0c36-11e5-a6c0-1697f925ec7b
+| WDO_Language: WDO_en
+| WDO_META_END
+-----------------------------------------------------------------------------
