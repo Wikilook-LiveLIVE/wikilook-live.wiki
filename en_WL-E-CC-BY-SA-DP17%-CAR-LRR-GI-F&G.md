@@ -54,7 +54,7 @@ This kind of complex licensing might not be perfect at the time of publishing of
 
 * https://docs.google.com/document/d/1ZH72AqvKyC0XOTAfv4Mda8xudQi5RXPHfwkcYMlUwR8
 * http://live.wikilook.com/blog/2015/06/06/wl-e-cc-by-sa-dp17-car-lrr-gi-fg/
-* http://live.wikilook.com/ja/2015/06/06/wl-e-cc-by-sa-dp17-car-lrr-gi- fg%EF%BC%88en%E3%83%AA%E3%83%B3%E3%82%AF%EF%BC%89/
+* http://live.wikilook.com/ja/2015/06/06/wl-e-cc-by-sa-dp17-car-lrr-gi-fg%EF%BC%88en%E3%83%AA%E3%83%B3%E3%82%AF%EF%BC%89/
 * http://live.wikilook.com/cs/2015/06/06/wl-e-cc-by-sa-dp17-car-lrr-gi-fg-en-link/
 * http://www.wikilook.com/wiki/WL-E-CC-BY-SA-DP17-CAR-LRR-GI-FG
 * https://github.com/Wikilook-LiveLIVE/wikilook-live/wiki/en_WL-E-CC-BY-SA-DP17%25-CAR-LRR-GI-F&G
