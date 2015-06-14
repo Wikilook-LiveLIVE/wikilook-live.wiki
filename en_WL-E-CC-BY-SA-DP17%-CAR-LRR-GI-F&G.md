@@ -64,7 +64,7 @@ This kind of complex licensing might not be perfect at the time of publishing of
 
 This text is Open Source and available for use or translation under following license.
 
-This material is available under the WL-E-CC-BY-SA-DP17%-CAR-LRR-GI-F&G License.
+This material is available under the http://www.wikilook.com/wiki/WL-E-CC-BY-SA-DP17-CAR-LRR-GI-FG License.
 
 # Meta
 
